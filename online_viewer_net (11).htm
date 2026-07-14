@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Turbo Racer</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#0d0d0d;
+    color:white;
+}
+
+header{
+    width:100%;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:fixed;
+    top:0;
+    background:rgba(0,0,0,.8);
+    backdrop-filter:blur(8px);
+    z-index:1000;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+    color:#ff2d2d;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ff2d2d;
+}
+
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    padding:20px;
+    background:
+    linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.7)),
+    url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+}
+
+.hero h1{
+    font-size:70px;
+    color:#ff2d2d;
+}
+
+.hero p{
+    margin:20px 0;
+    font-size:22px;
+    color:#ddd;
+    max-width:700px;
+}
+
+.btn{
+    padding:15px 40px;
+    background:#ff2d2d;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    font-size:18px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#ff5555;
+    transform:scale(1.05);
+}
+
+section{
+    padding:80px 8%;
+}
+
+.title{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#1b1b1b;
+    border-radius:15px;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:15px;
+    color:#ff2d2d;
+}
+
+.card p{
+    padding:0 15px 20px;
+    color:#bbb;
+}
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.feature{
+    background:#1b1b1b;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.feature h3{
+    color:#ff2d2d;
+    margin-bottom:10px;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:#111;
+    color:#888;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:45px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+header{
+    flex-direction:column;
+}
+
+nav{
+    margin-top:15px;
+}
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<div class="logo">🏎 Turbo Racer</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Cars</a>
+<a href="#">Tracks</a>
+<a href="#">Leaderboard</a>
+<a href="#">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+<h1>Feel The Speed</h1>
+<p>
+Race the world's fastest supercars, drift through challenging tracks,
+and become the ultimate champion.
+</p>
+
+<a href=https class="btn">Play Now</a>
+</section>
+
+<section>
+
+<h2 class="title">Featured Cars</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=700&q=80">
+<h3>GT Hyper</h3>
+<p>Top Speed: 350 km/h • AWD • Twin Turbo</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=700&q=80">
+<h3>Speed X</h3>
+<p>Lightning acceleration and perfect cornering.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&w=700&q=80">
+<h3>Night Rider</h3>
+<p>Built for drifting and high-speed street racing.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Game Features</h2>
+
+<div class="features">
+
+<div class="feature">
+<h3>🏁 Career Mode</h3>
+<p>Win championships and unlock new cars.</p>
+</div>
+
+<div class="feature">
+<h3>🌍 Multiplayer</h3>
+<p>Race against players from around the world.</p>
+</div>
+
+<div class="feature">
+<h3>🚗 100+ Cars</h3>
+<p>Drive sports cars, muscle cars, and hypercars.</p>
+</div>
+
+<div class="feature">
+<h3>🌃 Realistic Graphics</h3>
+<p>Experience next-generation visuals and weather.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Turbo Racer | Ultimate Car Racing Experience
+</footer>
+
+</body>
+</html>
